@@ -1,2 +1,5 @@
-# NuclearProjectAlfredAndTeo
-Nucelear Project for the Kärnkraft - Teknik och system course
+To run the code you need:
+numpy 
+matplotlib.pyplot
+
+
