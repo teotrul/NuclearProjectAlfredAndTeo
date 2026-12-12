@@ -83,7 +83,7 @@ for lr in lr_cases:
     lr_curves[lr] = occ_lr * (1.0 + idc_smr_const)
 
 #Scaling factor (n) uncertainty data: 0.40 to 0.70 with central n = 0.65
-n_cases = [0.40, 0.50, 0.60, 0.70]
+n_cases = [0.45, 0.55, 0.65, 0.75]
 n_curves = {}
 for n_val in n_cases:
     foak_n = overnight_capital_cost_smr(p_smr, p_large, occ_large_range[1], n_val)
@@ -179,8 +179,8 @@ plt.tight_layout()
 # Figure 4: Scaling factor (n) uncertainty (0.40 to 0.70)
 plt.figure(figsize=(7.5, 5))
 plt.fill_between(
-    units, n_curves[0.70], n_curves[0.40],
-    color="darkorange", alpha=0.15, label="Scaling exponent range (n = 0.40 to 0.70)"
+    units, n_curves[0.75], n_curves[0.45],
+    color="darkorange", alpha=0.15, label="Scaling exponent range (n = 0.45 to 0.75)"
 )
 for n_val, marker in zip(n_cases, ["v", "x", "o", "s"]):
     ls = "-" if n_val == 0.60 else "--"
